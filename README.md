@@ -6,17 +6,21 @@
 
 ## 立即进入
 
-本机站点正在运行：
+**公网在线版（GitHub Pages，推荐）**
 
-**http://127.0.0.1:8788/**
+### 🌊 [https://fdc233.github.io/xingyuan-study/](https://fdc233.github.io/xingyuan-study/)
 
-以后重新启动：双击 [启动星渊自习室.cmd](启动星渊自习室.cmd)，或运行 `start-study.ps1`。等价的手工启动命令（在任意终端进入本目录后）：
+源码仓库：[FDC233/xingyuan-study](https://github.com/FDC233/xingyuan-study)
+
+**在本机离线使用**
+
+本机站点运行时打开 `http://127.0.0.1:8788/`。关闭后重新启动：双击 [启动星渊自习室.cmd](启动星渊自习室.cmd)，或运行 `start-study.ps1`。等价的手工启动命令（在任意终端进入本目录后）：
 
 ```powershell
 python -m http.server 8788 --bind 127.0.0.1
 ```
 
-打开 `http://127.0.0.1:8788/`，建议使用新版 Edge 或 Chrome。不需要安装 npm 依赖，不需要联网或登录。所有讲义、题库、样式、脚本和实操文件都在本目录，断网也能使用。本项目是纯静态站点，也可以直接发布到 GitHub Pages。
+建议使用新版 Edge、Chrome 或手机浏览器。不需要安装 npm 依赖，不需要注册账号或登录；学习进度只保存在当前浏览器的 localStorage。所有讲义、题库、样式、脚本和实操文件都在仓库中，静态托管即可运行。
 
 ## 网站里有什么
 
