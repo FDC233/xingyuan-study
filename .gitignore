@@ -1,0 +1,8 @@
+.runtime/
+.test/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
